@@ -18,7 +18,7 @@ Get the entire application running with a single command!
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/ahmedknasr-dev/apartment-listing-app.git
+   git clone https://github.com/ahmedknasr/apartment-listing-app.git
    cd apartment-listing-app
    ```
 
